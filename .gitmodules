@@ -1,0 +1,13 @@
+[submodule "Framework2D/third_party/ImGuiFileDialog"]
+	path = Framework2D/third_party/ImGuiFileDialog
+	url = https://github.com/aiekick/ImGuiFileDialog.git
+[submodule "Framework2D/third_party/imgui"]
+	path = Framework2D/third_party/imgui
+	url = https://github.com/ocornut/imgui.git
+[submodule "Framework2D/third_party/glfw"]
+	path = Framework2D/third_party/glfw
+	url = https://github.com/glfw/glfw.git
+[submodule "Framework3D/Framework3D"]
+	path = Framework3D/Framework3D
+	url = https://github.com/USTC-CG-NEXT/Framework3D.git
+	branch = homework
